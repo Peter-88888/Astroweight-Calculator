@@ -3,13 +3,23 @@
 
 <head>
   <meta charset="utf-8">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel = "stylesheet" href="style.css">
   <title>Astro Weight Calculator</title>
 </head>
 
 <body>
-  <!-- Write your markup here  -->
-
+  <h1>- Astro Weight Calculator -</h1>
+  <div class="box">
+  <p id = "weight">Enter your weight here</p>
+  <input id="user-weight" type="text" placeholder="Weight (lbs)" />
+  <p id = "planet-select">Select a Planet</p>
+  <select id="planets" alt="select-planet"></select>
+  <button id="calculate-button" alt="calculate">Calculate</button>
+  <p id="output"></p>
+  </div>
   <script src="main.js" charset="utf-8"></script>
+  
 </body>
 
 </html>
